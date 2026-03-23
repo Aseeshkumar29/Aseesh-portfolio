@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Aseesh Kumar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .resume-page-wrapper {
+            position: relative;
+            z-index: 2;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 120px 24px 80px;
+        }
+        .resume-header {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 40px;
+            z-index: 3;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .resume-wrapper {
+            max-width: 900px;
+            width: 100%;
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-xl);
+            padding: 24px;
+            box-shadow: var(--glass-shadow);
+            transition: var(--transition-smooth);
+            position: relative;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            overflow: visible;
+        }
+        .resume-wrapper:hover {
+            box-shadow: var(--glass-shadow-hover);
+            border-color: var(--accent-1);
+        }
+        .resume-pdf {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1 / 1.4142;
+            border: none;
+            border-radius: var(--radius-md);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+            background: transparent;
+            opacity: 0;
+            overflow: hidden;
+            animation: pdfFadeIn 1s cubic-bezier(0.4, 0, 0.2, 1) forwards 0.4s;
+        }
+        @keyframes pdfFadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Gradient Mesh Background -->
+    <div class="glass-bg" aria-hidden="true">
+        <div class="glass-blob blob-1"></div>
+        <div class="glass-blob blob-2"></div>
+        <div class="glass-blob blob-3"></div>
+        <div class="glass-blob blob-4"></div>
+        <div class="glass-blob blob-5"></div>
+        <!-- Floating Programming Language Icons -->
+        <div class="floating-icon fi-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt=""></div>
+        <div class="floating-icon fi-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""></div>
+        <div class="floating-icon fi-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt=""></div>
+        <div class="floating-icon fi-4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""></div>
+        <div class="floating-icon fi-5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""></div>
+        <div class="floating-icon fi-6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt=""></div>
+        <div class="floating-icon fi-7"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt=""></div>
+        <div class="floating-icon fi-8"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt=""></div>
+    </div>
+
+    <!-- Custom Cursor & Glow Effect -->
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+    <div class="custom-cursor-outline" id="customCursorOutline">
+        <div class="custom-cursor-border"></div>
+        <div class="custom-cursor-icon" id="customCursorIcon"><i class="fas fa-terminal"></i></div>
+    </div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-glass">AK</span>
+            </a>
+            <div class="nav-right" style="margin-left: auto;">
+            </div>
+        </div>
+    </nav>
+
+    <div class="resume-page-wrapper" id="hero">
+        <div class="resume-header" data-animate="fade-up">
+            <a href="index.html" class="btn btn-outline">
+                <i class="fas fa-arrow-left"></i>
+                <span>Back to Portfolio</span>
+            </a>
+            <a href="assets/Aseesh_Kumar_CV.pdf" download class="btn btn-primary">
+                <i class="fas fa-download"></i>
+                <span>Download Resume</span>
+            </a>
+            <a href="assets/Aseesh_Kumar_CV.pdf" target="_blank" class="btn btn-outline">
+                <i class="fas fa-external-link-alt"></i>
+                <span>Open in New Tab</span>
+            </a>
+        </div>
+        
+        <div class="resume-wrapper" data-animate="fade-up" data-delay="100">
+            <iframe src="assets/Aseesh_Kumar_CV.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH" class="resume-pdf" title="Aseesh Kumar CV"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

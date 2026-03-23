@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aseesh Kumar | Software Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Maddula Aseesh Kumar – Software Developer skilled in C++, Python, ML, and Web Development. Explore projects, skills, and experience.">
+    <meta name="keywords" content="Aseesh Kumar, Software Developer, Portfolio, C++, Python, Machine Learning, Web Development">
+    <meta name="author" content="Maddula Aseesh Kumar">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+    <!-- Zipper Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="zip-left"></div>
+        <div class="zip-right"></div>
+        <div class="zip-track">
+            <div class="zip-teeth"></div>
+            <div class="zip-slider" id="zipSlider">
+                <div class="zip-pull"></div>
+            </div>
+        </div>
+        <div class="zip-logo">
+            <span class="logo-glass">Ak</span>
+            <p class="zip-loading-text">Loading<span class="zip-dots"></span></p>
+        </div>
+    </div>
+
+    <!-- Animated Gradient Mesh Background -->
+    <div class="glass-bg" aria-hidden="true">
+        <div class="glass-blob blob-1"></div>
+        <div class="glass-blob blob-2"></div>
+        <div class="glass-blob blob-3"></div>
+        <div class="glass-blob blob-4"></div>
+        <div class="glass-blob blob-5"></div>
+        <!-- Floating Programming Language Icons -->
+        <div class="floating-icon fi-1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt=""></div>
+        <div class="floating-icon fi-2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""></div>
+        <div class="floating-icon fi-3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt=""></div>
+        <div class="floating-icon fi-4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""></div>
+        <div class="floating-icon fi-5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""></div>
+        <div class="floating-icon fi-6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt=""></div>
+        <div class="floating-icon fi-7"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt=""></div>
+        <div class="floating-icon fi-8"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt=""></div>
+    </div>
+
+    <!-- Custom Cursor & Glow Effect -->
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+    <div class="custom-cursor-outline" id="customCursorOutline">
+        <div class="custom-cursor-border"></div>
+        <div class="custom-cursor-icon" id="customCursorIcon"><i class="fas fa-terminal"></i></div>
+    </div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-glass">Portfolio</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="resume.html" target="_blank" class="nav-cta">Resume</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-container centered-hero">
+            <div class="hero-content">
+                <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                    <span class="gradient-text">Maddula Aseesh kumar</span>
+                </h1>
+                <p class="hero-typewriter" data-animate="fade-up" data-delay="200">
+                    <span id="typewriter"></span><span class="typewriter-cursor">|</span>
+                </p>
+                <p class="hero-description" data-animate="fade-up" data-delay="300">
+                    AI & ML Engineer specialized in building intelligent systems and scalable architectures 
+                    for the next generation of computing.
+                </p>
+                <div class="hero-actions" data-animate="fade-up" data-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <!-- <i class="fas fa-code"></i> -->
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Me</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content" data-animate="fade-right">
+                    <p class="about-text">
+                        I am an <strong>AI & ML Engineer</strong> dedicated to building secure, intelligent systems, with experience ranging from 
+                        <strong>Machine Learning</strong> threat detection to optimized <strong>healthcare data structures</strong> and modern 
+                        <strong>web architectures</strong>. I specialize in developing scalable, high-performance solutions that bridge complex 
+                        algorithms with efficient, real-world user experiences.
+                    </p>
+                    <p class="about-text">
+                        Currently, I am focused on refining my expertise in <strong>deep learning</strong> and <strong>system design</strong>, 
+                        always aiming to contribute to projects that enhance digital security and human-centric technology. I am eager to 
+                        collaborate with visionary teams to turn ambitious concepts into impactful, production-ready realities.
+                    </p>
+                </div>
+                <div class="about-visual" data-animate="fade-left">
+                    <!-- Modern Dashboard Portrait Frame -->
+                    <div class="modern-profile-frame">
+                        <img src="assets/Profile pic.jpeg" alt="Maddula Aseesh kumar" class="profile-photo-clear">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"></span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category" data-animate="fade-up" data-delay="100">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" class="skill-logo">
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="skill-logo">
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-logo">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Libraries -->
+                <div class="skill-category" data-animate="fade-up" data-delay="200">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>Frameworks & Libraries</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-logo">
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-logo">
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" class="skill-logo">
+                            <span>Pandas</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" class="skill-logo">
+                            <span>NumPy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category" data-animate="fade-up" data-delay="300">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" class="skill-logo">
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-logo">
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-logo">
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google Colab" class="skill-logo">
+                            <span>Google Colab</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category soft-skills-card" data-animate="fade-up" data-delay="400">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-lightbulb" style="color: var(--accent-2);"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-comment-dots" style="color: var(--accent-1);"></i>
+                            <span>Communication</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-users" style="color: var(--accent-2);"></i>
+                            <span>Team Work</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-crown" style="color: var(--accent-1);"></i>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all-skills-wrapper" style="text-align: center; margin-top: 3rem;" data-animate="fade-up">
+                <a href="skills.html" target="_blank" class="btn btn-primary">
+                    <span>View All Skills</span>
+                    <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"></span>
+                <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-image">
+                        <div class="project-img-inner">
+                            <img src="assets/project-malicious.png" alt="Malicious Webpage Detection Project">
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aseeshkumar29/Malicious-Webpage-Detection-.git" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Malicious Webpage Detection</h3>
+                        <p class="project-desc">
+                            ML-based system to identify malicious webpages through URL pattern analysis, 
+                            HTML structure examination, and behavioral indicators.
+                        </p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-image">
+                        <div class="project-img-inner">
+                            <img src="assets/project-hospital.png" alt="Hospital Patient Record System">
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aseeshkumar29/Hospital-Patient-Record-System.git" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Hospital Patient Record System</h3>
+                        <p class="project-desc">
+                            Efficient patient record management using linked lists, trees, and hash tables 
+                            with optimized CRUD operations and medical history tracking.
+                        </p>
+                        <div class="project-tags">
+                            <span>C++</span>
+                            <span>Data structures and algorithms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-animate="fade-up" data-delay="300">
+                    <div class="project-image">
+                        <div class="project-img-inner">
+                            <img src="assets/project-carrental.png" alt="Car Rental and Reservation System">
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/Aseeshkumar29/Car-Rental-and-Reservation.git" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Car Rental & Reservation</h3>
+                        <p class="project-desc">
+                            Responsive web app enabling real-time car browsing, availability checks, and 
+                            seamless booking with interactive dashboards.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>React.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"></span>
+                <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+            </div>
+            
+            <div class="education-timeline">
+                <!-- B.Tech -->
+                <div class="training-card" data-animate="fade-up">
+                    <div class="training-content">
+                        <div class="training-header">
+                            <h3>B.Tech, CSE (AI & ML)</h3>
+                            <span class="training-badge">6.04 CGPA</span>
+                        </div>
+                        <p class="training-org">Lovely Professional University</p>
+                        <p class="training-date">2023 - Present | Phagwara, Punjab</p>
+                    </div>
+                </div>
+
+                <!-- Intermediate -->
+                <div class="training-card" data-animate="fade-up">
+                    <div class="training-content">
+                        <div class="training-header">
+                            <h3>Intermediate (MPC)</h3>
+                            <span class="training-badge">91%</span>
+                        </div>
+                        <p class="training-org">Sri Chaitanya Junior College</p>
+                        <p class="training-date">2021 – 2023 | Eluru, AP</p>
+                    </div>
+                </div>
+
+                <!-- Matriculation -->
+                <div class="training-card" data-animate="fade-up">
+                    <div class="training-content">
+                        <div class="training-header">
+                            <h3>Matriculation</h3>
+                            <span class="training-badge">98%</span>
+                        </div>
+                        <p class="training-org">Bhashyam E.M High School</p>
+                        <p class="training-date">2020 – 2021 | Eluru, AP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section -->
+    <section class="section training" id="training">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"></span>
+                <h2 class="section-title">Training & <span class="gradient-text">Certifications</span></h2>
+            </div>
+            
+            <div class="certs-carousel-wrapper">
+                <button class="carousel-btn prev" id="certsPrevBtn" aria-label="Previous Certifications">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="certs-carousel" id="certsCarousel">
+                    <!-- Oracle Data Platform 2025 -->
+                    <a href="https://drive.google.com/file/d/1cIIjE2JppmLwro5QH74fCAPgJIbp00Qf/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="100">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/cloud_cert_front.png" alt="Oracle Data Platform">
+                                    <div class="cert-platform" style="background: #c23616;">Oracle</div>
+                                    <div class="cert-date-overlay">Mar '26</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #c23616;">Oracle Data Platform 2025 Certified Foundations Associate</h3>
+                                    <p class="cert-desc">Certified foundations in Oracle Data Platform covering databases, data lakes, and analytics services.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Oracle Verified</span>
+                                        <span class="cert-date" style="color: #c23616;">Mar 2026</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1cIIjE2JppmLwro5QH74fCAPgJIbp00Qf&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Oracle Data Platform 2025</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- IBM AI Fundamentals -->
+                    <a href="https://drive.google.com/file/d/1_zbn40iqwubqopuIturxOF1pXPapN9nd/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="200">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/ai_ml_cert_front.png" alt="IBM AI">
+                                    <div class="cert-platform" style="background: #0984e3;">IBM</div>
+                                    <div class="cert-date-overlay">Feb '26</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #0984e3;">Artificial Intelligence Fundamentals</h3>
+                                    <p class="cert-desc">Foundational training in AI pipelines, ML algorithms, and practical modeling logic.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">IBM SkillsBuild</span>
+                                        <span class="cert-date" style="color: #0984e3;">Feb 2026</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1_zbn40iqwubqopuIturxOF1pXPapN9nd&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>AI Fundamentals - IBM SkillsBuild</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Oracle Cloud Infrastructure 2025 -->
+                    <a href="https://drive.google.com/file/d/19Z6iNBv9k-JFsqcPZqDv4y30HIdzj6Pp/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="300">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/cloud_cert_front.png" alt="Oracle OCI">
+                                    <div class="cert-platform" style="background: #c23616;">Oracle</div>
+                                    <div class="cert-date-overlay">Feb '26</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #c23616;">Oracle Cloud Infrastructure 2025</h3>
+                                    <p class="cert-desc">Foundations Associate covering cloud concepts, OCI core services, pricing, and support.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Oracle Verified</span>
+                                        <span class="cert-date" style="color: #c23616;">Feb 2026</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=19Z6iNBv9k-JFsqcPZqDv4y30HIdzj6Pp&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Oracle Cloud Infrastructure 2025</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- HackerRank Python -->
+                    <a href="https://drive.google.com/file/d/1GM42Gc75_p10QMYXI6Dlp225GXWtlQfa/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="400">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/python_cert_front.png" alt="HackerRank Python">
+                                    <div class="cert-platform" style="background: #00b894;">HackerRank</div>
+                                    <div class="cert-date-overlay">Feb '26</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #00b894;">HackerRank Python Certificate</h3>
+                                    <p class="cert-desc">Demonstrated strong Python programming skills and problem-solving abilities via HackerRank assessments.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">HackerRank</span>
+                                        <span class="cert-date" style="color: #00b894;">Feb 2026</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1GM42Gc75_p10QMYXI6Dlp225GXWtlQfa&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>HackerRank Python Certificate</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Udemy Generative AI -->
+                    <a href="https://drive.google.com/file/d/1VP72F13t5FxlZ36KB8tRRMNvsUcS7Rjr/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="500">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/ai_ml_cert_front.png" alt="Generative AI">
+                                    <div class="cert-platform" style="background: #a435f0;">Udemy</div>
+                                    <div class="cert-date-overlay">Aug '25</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #a435f0;">Master Generative AI & Generative AI Tools</h3>
+                                    <p class="cert-desc">Comprehensive training in ChatGPT, DALL-E, and other cutting-edge generative AI tools and applications.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Udemy</span>
+                                        <span class="cert-date" style="color: #a435f0;">Aug 2025</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1VP72F13t5FxlZ36KB8tRRMNvsUcS7Rjr&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Master Generative AI - Udemy</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Infosys Generative AI -->
+                    <a href="https://drive.google.com/file/d/1Ym31-Ip9Jt7pUNEcgOs8dXZi1YQUdJTs/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="600">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/ai_ml_cert_front.png" alt="Infosys Gen AI">
+                                    <div class="cert-platform" style="background: #0077b6;">Infosys</div>
+                                    <div class="cert-date-overlay">Aug '25</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #0077b6;">Build Generative AI Apps with No-Code Tools</h3>
+                                    <p class="cert-desc">Building generative AI applications and solutions using no-code platforms and tools.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Infosys Springboard</span>
+                                        <span class="cert-date" style="color: #0077b6;">Aug 2025</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1Ym31-Ip9Jt7pUNEcgOs8dXZi1YQUdJTs&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Generative AI Apps - Infosys Springboard</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Summer Training -->
+                    <a href="https://drive.google.com/file/d/10tUPJ06KN9vRgSTqGmUQpPBPUBfL6AJ-/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="700">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/training_cert_front.png" alt="Summer Training">
+                                    <div class="cert-platform" style="background: #e17055;">Training</div>
+                                    <div class="cert-date-overlay">Aug '25</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #e17055;">Summer Training Certificate</h3>
+                                    <p class="cert-desc">Intensive hands-on summer training program focused on industry-ready software development skills.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Summer Program</span>
+                                        <span class="cert-date" style="color: #e17055;">Aug 2025</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=10tUPJ06KN9vRgSTqGmUQpPBPUBfL6AJ-&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Summer Training Certificate</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- CSE Pathshala Python -->
+                    <a href="https://drive.google.com/file/d/15UMgQzOPKpt6UlbvLUX7DCudo10LcPqR/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="800">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/python_cert_front.png" alt="Python ML/AI">
+                                    <div class="cert-platform" style="background: #6c5ce7;">CSE Pathshala</div>
+                                    <div class="cert-date-overlay">Mar '24</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #6c5ce7;">Unrevealing Basic Python towards ML/AI</h3>
+                                    <p class="cert-desc">Foundational Python programming with applications in Machine Learning and Artificial Intelligence.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">CSE Pathshala</span>
+                                        <span class="cert-date" style="color: #6c5ce7;">Mar 2024</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=15UMgQzOPKpt6UlbvLUX7DCudo10LcPqR&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Python towards ML/AI - CSE Pathshala</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Infosys Python -->
+                    <a href="https://drive.google.com/file/d/1bjkSahaPCzI4iYb1S_5qHUBtA__TPxJP/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="900">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/python_cert_front.png" alt="Infosys Python">
+                                    <div class="cert-platform" style="background: #0077b6;">Infosys</div>
+                                    <div class="cert-date-overlay">Feb '24</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #0077b6;">Introduction To Python</h3>
+                                    <p class="cert-desc">Comprehensive introduction to Python programming fundamentals and practical coding exercises.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">Infosys Springboard</span>
+                                        <span class="cert-date" style="color: #0077b6;">Feb 2024</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1bjkSahaPCzI4iYb1S_5qHUBtA__TPxJP&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Introduction To Python - Infosys</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- FreeCodeCamp Responsive Web Design -->
+                    <a href="https://drive.google.com/file/d/1nKuqGboO_32g-XdWf0zDKFkJHInDvRyg/view?usp=sharing" target="_blank" class="cert-card" data-animate="fade-up" data-delay="1000">
+                        <div class="cert-card-inner">
+                            <div class="cert-card-front">
+                                <div class="cert-image-wrapper">
+                                    <img src="assets/web_design_cert_front.png" alt="Responsive Web Design">
+                                    <div class="cert-platform" style="background: #0a0a23;">freeCodeCamp</div>
+                                    <div class="cert-date-overlay">Oct '23</div>
+                                </div>
+                                <div class="cert-content">
+                                    <h3 class="cert-title" style="color: #f1be32;">Responsive Web Design</h3>
+                                    <p class="cert-desc">Complete responsive web design certification covering HTML, CSS, Flexbox, Grid, and accessibility.</p>
+                                    <div class="cert-meta">
+                                        <span class="cert-org">freeCodeCamp</span>
+                                        <span class="cert-date" style="color: #f1be32;">Oct 2023</span>
+                                    </div>
+                                </div>
+                                <div class="cert-footer">Hover to view certificate</div>
+                            </div>
+                            <div class="cert-card-back">
+                                <img src="https://drive.google.com/thumbnail?id=1nKuqGboO_32g-XdWf0zDKFkJHInDvRyg&sz=w1000" alt="Certificate">
+                                <p>Click to open in new tab</p>
+                                <span>Responsive Web Design - freeCodeCamp</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <button class="carousel-btn next" id="certsNextBtn" aria-label="Next Certifications">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"></span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">
+                    I'm always open to new opportunities and collaborations. 
+                    Feel free to reach out!
+                </p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards" data-animate="fade-right">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=assishsahasra@gmail.com" target="_blank" class="contact-card" id="contact-email">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>assishsahasra@gmail.com</p>
+                        <span class="contact-card-action">Send Email <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="tel:+916309750955" class="contact-card" id="contact-phone">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>+91-6309750955</p>
+                        <span class="contact-card-action">Call Now <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="https://linkedin.com/in/aseesh-kumar" target="_blank" class="contact-card" id="contact-linkedin">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/aseesh-kumar</p>
+                        <span class="contact-card-action">Connect <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                    <a href="https://github.com/Aseeshkumar29" target="_blank" class="contact-card" id="contact-github">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>github.com/Aseeshkumar29</p>
+                        <span class="contact-card-action">View Profile <i class="fas fa-arrow-right"></i></span>
+                    </a>
+                </div>
+                <div class="contact-form-wrap" data-animate="fade-left">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/xnjgkoyv" method="POST">
+                        <h3>Send me a message</h3>
+                        <input type="hidden" name="subject" value="New Contact from Portfolio Website">
+                        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                        <div class="form-group">
+                            <input type="text" name="name" id="formName" placeholder=" " required>
+                            <label for="formName">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" id="formEmail" placeholder=" " required>
+                            <label for="formEmail">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" id="formSubject" placeholder=" " required>
+                            <label for="formSubject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" id="formMessage" rows="4" placeholder=" " required></textarea>
+                            <label for="formMessage">Message</label>
+                        </div>
+                        <button type="submit" id="formSubmitBtn" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div id="formResult" class="form-result"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-socials">
+                    <a href="https://github.com/Aseeshkumar29" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/aseesh-kumar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=assishsahasra@gmail.com" target="_blank" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Aseesh Kumar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

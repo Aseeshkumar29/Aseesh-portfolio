@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Arsenal | Aseesh Kumar</title>
+    <meta name="description" content="Portfolio of Maddula Aseesh Kumar – Software Developer skilled in C++, Python, ML, and Web Development. Explore projects, skills, and experience.">
+    <meta name="keywords" content="Aseesh Kumar, Software Developer, Portfolio, C++, Python, Machine Learning, Web Development, Skills, Arsenal">
+    <meta name="author" content="Maddula Aseesh Kumar">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+    <!-- Zipper Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="zip-left"></div>
+        <div class="zip-right"></div>
+        <div class="zip-track">
+            <div class="zip-teeth"></div>
+            <div class="zip-slider" id="zipSlider">
+                <div class="zip-pull"></div>
+            </div>
+        </div>
+        <div class="zip-logo">
+            <span class="logo-glass">AK</span>
+            <p class="zip-loading-text">Loading<span class="zip-dots"></span></p>
+        </div>
+    </div>
+
+    <!-- Animated Gradient Mesh Background -->
+    <div class="glass-bg" aria-hidden="true">
+        <div class="glass-blob blob-1"></div>
+        <div class="glass-blob blob-2"></div>
+        <div class="glass-blob blob-3"></div>
+        <div class="glass-blob blob-4"></div>
+        <div class="glass-blob blob-5"></div>
+    </div>
+
+    <!-- Custom Cursor & Glow Effect -->
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+    <div class="custom-cursor-outline" id="customCursorOutline">
+        <div class="custom-cursor-border"></div>
+        <div class="custom-cursor-icon" id="customCursorIcon"><i class="fas fa-terminal"></i></div>
+    </div>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html#hero" class="nav-logo">
+                <span class="logo-glass">AK</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html#hero" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link active">Skills</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#education" class="nav-link">Education</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="resume.html" target="_blank" class="nav-cta">Resume</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Technical Arsenal Section -->
+    <section class="section arsenal-section" id="arsenal">
+        <div class="container">
+            <div data-animate="fade-down" style="display: flex; justify-content: flex-start; margin-bottom: 2rem;">
+                <a href="index.html" class="btn btn-outline" style="padding: 10px 24px; font-size: 0.85rem; border-color: rgba(255, 255, 255, 0.4);">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Portfolio</span>
+                </a>
+            </div>
+            <div class="section-header" data-animate="fade-up">
+                <h1 class="section-title" style="text-transform:none; font-size: clamp(2rem,4vw,3rem);">Skill Matrix</h1>
+                <p class="section-subtitle" style="margin: 16px auto 0; max-width: 600px;">A comprehensive overview of the technical and interpersonal skills I've cultivated.</p>
+            </div>
+            
+            <div class="arsenal-filters" data-animate="fade-up" data-delay="100">
+                <button class="filter-btn active" data-filter="all">All Skills</button>
+                <button class="filter-btn" data-filter="ProgrammingLanguages">ProgrammingLanguages</button>
+                <button class="filter-btn" data-filter="Frontend">Frontend</button>
+                <button class="filter-btn" data-filter="Backend">Backend</button>
+                <button class="filter-btn" data-filter="Databases">Databases</button>
+                <button class="filter-btn" data-filter="Tools">Tools</button>
+                <button class="filter-btn" data-filter="SoftSkills">Soft Skills</button>
+            </div>
+            
+            <div class="arsenal-grid" data-animate="fade-up" data-delay="200">
+                <!-- C -->
+                <div class="arsenal-card tilt-3d" data-category="ProgrammingLanguages">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">C</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">ProgrammingLanguages</span>
+                </div>
+                <!-- C++ -->
+                <div class="arsenal-card tilt-3d" data-category="ProgrammingLanguages">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">C++</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">ProgrammingLanguages</span>
+                </div>
+                <!-- Java -->
+                <div class="arsenal-card tilt-3d" data-category="ProgrammingLanguages">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Java</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">ProgrammingLanguages</span>
+                </div>
+                <!-- Python -->
+                <div class="arsenal-card tilt-3d" data-category="ProgrammingLanguages">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Python</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">ProgrammingLanguages</span>
+                </div>
+                <!-- React -->
+                <div class="arsenal-card tilt-3d" data-category="Frontend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">React</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Frontend</span>
+                </div>
+                <!-- HTML -->
+                <div class="arsenal-card tilt-3d" data-category="Frontend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">HTML</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Frontend</span>
+                </div>
+                <!-- CSS -->
+                <div class="arsenal-card tilt-3d" data-category="Frontend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">CSS</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Frontend</span>
+                </div>
+                <!-- JavaScript -->
+                <div class="arsenal-card tilt-3d" data-category="Frontend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">JavaScript</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Frontend</span>
+                </div>
+                <!-- Tailwind CSS -->
+                <div class="arsenal-card tilt-3d" data-category="Frontend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Tailwind CSS</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Frontend</span>
+                </div>
+                <!-- Node.js -->
+                <div class="arsenal-card tilt-3d" data-category="Backend">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Node.js</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Backend</span>
+                </div>
+                <!-- MongoDB -->
+                <div class="arsenal-card tilt-3d" data-category="Databases">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">MongoDB</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Databases</span>
+                </div>
+                <!-- MySQL -->
+                <div class="arsenal-card tilt-3d" data-category="Databases">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">MySQL</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Databases</span>
+                </div>
+                <!-- Linux -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Linux</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- Git -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Git</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- VS Code -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">VS Code</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- Pandas -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Pandas</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- NumPy -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">NumPy</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- Google Colab -->
+                <div class="arsenal-card tilt-3d" data-category="Tools">
+                    <div class="arsenal-card-icon">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Google Colab">
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Google Colab</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Tools</span>
+                </div>
+                <!-- Team Work -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-users" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Team Work</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+                <!-- Adaptability -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-exchange-alt" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Adaptability</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+                <!-- Prioritization -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-sort-amount-up" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Prioritization</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+                <!-- Communication -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-comments" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Communication</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+                <!-- Problem Solving -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-puzzle-piece" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Problem Solving</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+                <!-- Time Management -->
+                <div class="arsenal-card tilt-3d" data-category="SoftSkills">
+                    <div class="arsenal-card-icon">
+                        <i class="fas fa-clock" style="font-size: 1.8rem; color: #fff;"></i>
+                    </div>
+                    <div class="arsenal-card-content">
+                        <div class="arsenal-header">
+                            <h3 class="arsenal-name">Time Mgt.</h3>
+                        </div>
+                    </div>
+                    <span class="category-label">Soft Skills</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">AK.dev</div>
+            <p class="footer-text">Building the future line by line.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/Aseeshkumar29" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/aseesh-kumar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://twitter.com/Aseesh_kumar" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="mailto:aseesh8kumar@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="footer-copy">&copy; <span id="year">2026</span> Maddula Aseesh Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Custom logic for Skills filtering and 3D Tilt initializations locally on cards if required.
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('.arsenal-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    const filter = btn.getAttribute('data-filter');
+                    
+                    cards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'flex';
+                            setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0) scale(1)'; }, 10);
+                        } else {
+                            card.style.opacity = '0'; 
+                            card.style.transform = 'translateY(10px) scale(0.95)';
+                            setTimeout(() => { card.style.display = 'none'; }, 300);
+                        }
+                    });
+                });
+            });
+
+            // Make sure the footer year is updated
+            const yearSpan = document.getElementById('year');
+            if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
